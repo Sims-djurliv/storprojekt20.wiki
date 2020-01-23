@@ -1,0 +1,1 @@
+Jag gjorde ett post system för sidan som typ fungerar. jag gjorde också lite fint css. har också jobbat lite på databasen. 
