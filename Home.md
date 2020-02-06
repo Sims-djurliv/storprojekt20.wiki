@@ -1,1 +1,3 @@
 Jag har skapat mappstrukturen för projektet och skapat nödvändiga filer såsom databasen, slim och ruby. Jag har också börjat göra ett grundläggande inloggnings system för min sida som fungerar hyfsat bra. Eftersom att vi inte riktigt har kommit igång med projektet så har jag inga saker som gått speciellt bra eller dåligt. 
+
+Idag har jag mest arbetat med att på uppladningen av bilder att fungera. Jag gjorde mycket framsteg och man kan nu ladda upp en fil till filstrukturen men jag har lite arbete kvar för att kunna posta rätt bild till rätt post. 
